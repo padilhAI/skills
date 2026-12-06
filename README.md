@@ -1,22 +1,38 @@
 # skills
 
-Skills do Claude Code que eu uso e que vieram de outras pessoas. Cada uma mantém a licença e o crédito do autor.
+Claude Code skills I use for video editing, captions and studying. Most of them are mine; two come from other authors and keep their license.
 
-| Skill | Origem | O que mudou |
+## Mine
+
+Written by me with coding agents: I decided what each skill does and what it must not do. MIT, see `LICENSE`.
+
+| Skill | What it does |
+|---|---|
+| `cortes-padilha` | Picks and edits short cuts from talking-head videos (interviews, ads, Reels, Shorts, TikTok). |
+| `corte-opus-xml-padilha` | Opus Clip-style cuts delivered as clean videos plus Premiere, DaVinci, FCPXML or EDL timelines. |
+| `video-tracking-padilha` | Keeps the speaker centred when reframing to 9:16 (tracking, smoothing, FFmpeg patterns, checks). |
+| `corte-video-respect` | Editorial filter: rejects cuts whose subject or hook is a person. |
+| `capcut-operador` | Drives CapCut on macOS end to end (project generation, OCR clicks, export). Portuguese. |
+| `legendas-instagram` | Writes Instagram captions that add something the video does not say, in the poster's voice. Portuguese. |
+
+Machine-specific notes (client caption presets, local paths) live in a `local.md` next to a skill and are not in this repository.
+
+## From other authors
+
+| Skill | Source | Changes |
 |---|---|---|
-| `how/` | [poteto/how](https://github.com/poteto/how) (Lauren Tan, MIT), commit `b1ef429` | Agentes e modelos trocados para os do Claude Code (o original é do Cursor): exploradores `Explore`, explicador `general-purpose` com `opus`, críticos `opus`, `sonnet` e `codex exec` só leitura. Nome e gatilhos continuam em inglês, de propósito: uso como `/how`. |
-| `spaced-repetition/` | [YudiG12/ganeko-skills](https://github.com/YudiG12/ganeko-skills), `skills/beta/spaced-repetition` (Yudi Ganeko, MIT), commit `187e040` | Nada no código; só o `LICENSE` copiado para dentro da pasta. |
+| `how/` | [poteto/how](https://github.com/poteto/how) by Lauren Tan (MIT), commit `b1ef429` | Agents and models switched from Cursor to Claude Code: `Explore` explorers, `general-purpose` + `opus` explainer, `opus`, `sonnet` and read-only `codex exec` critics. |
+| `spaced-repetition/` | [YudiG12/ganeko-skills](https://github.com/YudiG12/ganeko-skills), `skills/beta/spaced-repetition`, by Yudi Ganeko (MIT), commit `187e040` | None; only the `LICENSE` copied into the folder. |
 
-## Instalar
-
-As duas contas do Claude Code usam a mesma cópia:
+## Install
 
 ```bash
-for c in ~/.claude ~/.claude-conta2; do rsync -a --exclude __pycache__ how spaced-repetition "$c/skills/"; done
+# -K keeps skills that are symlinks to another folder (shared with Codex or OpenCode)
+rsync -aK --exclude __pycache__ how spaced-repetition cortes-padilha ~/.claude/skills/
 ```
 
-Este repositório é a fonte: mude aqui, rode o teste e copie de novo.
+Test for `spaced-repetition` (the first run installs `fsrs` in a venv under `~/.cache`):
 
 ```bash
-python3 -m unittest discover -s spaced-repetition/scripts -p 'test_*.py'   # na primeira vez instala o fsrs num venv em ~/.cache
+python3 -m unittest discover -s spaced-repetition/scripts -p 'test_*.py'
 ```

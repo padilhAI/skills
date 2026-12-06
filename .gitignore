@@ -1,2 +1,4 @@
 __pycache__/
 .DS_Store
+# notas só desta máquina (clientes, caminhos locais)
+local.md
