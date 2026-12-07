@@ -53,7 +53,7 @@ Only `approved` clips can be rendered.
 ## Workflow
 
 1. Transcribe the video with word-level timestamps.
-2. Build normal cut candidates using the active video cutting skill.
+2. Build normal cut candidates using the active video cutting skill. Its opening rule still applies to the safe replacements: for Reels, TikTok and Shorts the first sentence closes within `3s`, `4s` at most (`checar-abertura.py`, described in `cortes-padilha`).
 3. Run the `corte_video_respect` filter on every candidate before ranking final clips.
 4. Remove rejected candidates from the cut pool.
 5. If the best moments are rejected, find safer concept-based moments instead.

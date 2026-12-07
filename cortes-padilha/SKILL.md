@@ -27,6 +27,7 @@ This skill is about editorial rhythm, not just silence removal. It removes what 
 8. **Keep breaths only when useful.** Breathing can stay if it supports emotion or prevents the edit from sounding robotic. Otherwise trim it.
 9. **Add micro-fades at cuts.** Use short audio fades around cut points to avoid pops.
 10. **Verify the final cut.** Listen to transitions and check that the speech still sounds natural.
+11. **Close the opening sentence fast (Reels, TikTok, Shorts).** The first sentence of the cut is a complete thought that ends within `3s`; `4s` is the hard limit. A viewer decides to stay or scroll in the first seconds, so the idea must land before that. If the strongest sentence sits in the middle of the take, open with it and let the context come after. Check with `python3 ~/Documents/IA/scripts/checar-abertura.py "<video final>"` (or `--picks picks.json` when the cut has word timings); a cut reported as `REPROVADO` is not delivered, and `CONFERIR` means read the sentence it shows and decide. Stories and long YouTube videos are outside this rule. `checar-abertura.py` is a script of this machine; the rule itself has one definition, in the public [Editor Amarelo](https://github.com/padilhAI/editor-amarelo) (`abertura` and `julgar_abertura` in `amarelo.py`), whose `cortar` shows the time and whose `finalizar` refuses a cut past `4s`.
 
 ## What To Cut
 
@@ -174,6 +175,7 @@ Before delivering a Cortes-Padilha edit:
 - Meaning and tone are preserved.
 - Audio cuts do not pop.
 - The pacing feels direct but still human.
+- Reels, TikTok and Shorts: `checar-abertura.py` shows the first sentence closing within `3s` (never past `4s`).
 
 ## Default Output
 
