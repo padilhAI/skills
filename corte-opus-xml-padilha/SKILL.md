@@ -76,13 +76,13 @@ The timeline file should reference the original media whenever possible so the u
 2. Make sure `OPENAI_API_KEY` is set in the environment before running AI/transcription tools when needed.
 3. Transcribe with word-level timestamps and cache transcripts in `edit/transcripts/`.
 4. Build or reuse `takes_packed.md`.
-5. Identify strong standalone moments in Opus Clip style: hook, context, value, payoff, and clean ending.
+5. Identify strong standalone moments in Opus Clip style: hook, context, value, payoff, and clean ending. For Reels, TikTok and Shorts the hook is one complete sentence that ends within `3s` of the clip (`4s` is the hard limit); when the best sentence is in the middle of the moment, put it first in the EDL and let the context follow.
 6. Apply `Cortes-Padilha` defaults: direct pacing, no dead air, no repeated starts, no gaguejos, no false starts, preserve meaning.
 7. If vertical social format is requested or implied, apply `Video-Tracking-Padilha`: 9:16, no black bars, smooth face/torso centering.
 8. Propose the strategy in plain Portuguese and wait for confirmation before editing, following `video-use` hard rules.
 9. Render previews without subtitles.
 10. Generate timeline interchange files after the EDL is stable.
-11. Verify output duration, audio transitions, framing, and that no subtitles were burned.
+11. Verify output duration, audio transitions, framing, and that no subtitles were burned. For Reels, TikTok and Shorts also run `python3 ~/Documents/IA/scripts/checar-abertura.py "<video final>"` (or `--picks picks.json` when the cut has word timings): `REPROVADO` (first sentence closes after `4s`) means recut the opening before delivery; `CONFERIR` means read the sentence it shows and decide.
 12. Persist decisions in `edit/project.md`.
 
 ## Strategy Confirmation Template
@@ -114,6 +114,7 @@ Then wait for user approval before executing.
 - Never burn subtitles unless explicitly requested.
 - Never cut inside a word.
 - Always add micro-fades at cut boundaries.
+- Reels, TikTok and Shorts: never deliver a clip whose first sentence closes after `4s` (target `3s`).
 - Preserve meaning and legal/commercial claims.
 - Preserve original media untouched.
 - Verify that exported videos have no burned captions before delivery.
