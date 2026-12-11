@@ -16,6 +16,7 @@ Written by me with coding agents: I decided what each skill does and what it mus
 | `legendas-instagram` | Writes Instagram captions that add something the video does not say, in the poster's voice. Portuguese. |
 | `desenhar-agente` | Designs an agent, skill, bot or routine before it is built: interviews you one question at a time (goal, process, tacit decisions, feedback, trigger, scope) and writes an approved spec. Method from Lauren Tan's article "Automate Anything with Grok Bot". Portuguese. |
 | `ae-camera-paralaxe` | Builds a 3D camera move with parallax inside After Effects from a JSON spec: photos split into 2.5D depth layers (Depth Anything + LaMa), static art, camera tracking and 3D type, with a frame QA for exposed edges. Portuguese. |
+| `treino-de-codigo` | Daily 30–45 min drill to read, explain and change by hand the code agents wrote in my projects: picks a recent agent commit, asks three questions one at a time, grades each and logs the gaps. Portuguese. |
 
 Machine-specific notes (client caption presets, local paths) live in a `local.md` next to a skill and are not in this repository.
 
