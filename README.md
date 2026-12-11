@@ -14,6 +14,7 @@ Written by me with coding agents: I decided what each skill does and what it mus
 | `corte-video-respect` | Editorial filter: rejects cuts whose subject or hook is a person. |
 | `capcut-operador` | Drives CapCut on macOS end to end (project generation, OCR clicks, export). Portuguese. |
 | `legendas-instagram` | Writes Instagram captions that add something the video does not say, in the poster's voice. Portuguese. |
+| `desenhar-agente` | Designs an agent, skill, bot or routine before it is built: interviews you one question at a time (goal, process, tacit decisions, feedback, trigger, scope) and writes an approved spec. Method from Lauren Tan's article "Automate Anything with Grok Bot". Portuguese. |
 
 Machine-specific notes (client caption presets, local paths) live in a `local.md` next to a skill and are not in this repository.
 
