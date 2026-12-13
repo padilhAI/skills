@@ -15,7 +15,7 @@ Objetivo: o Paulo vira dev júnior → pleno. Na entrevista ninguém deixa usar 
 - 30–45 min. Se passar, pare e registre onde parou.
 
 ## Passo 1 — escolher o trecho
-1. Leia `~/Documents/IA/treino-codigo/historico.md` (crie a pasta e o arquivo se não existirem) para não repetir commit e ver as lacunas anteriores.
+1. Leia `~/Documents/IA/projetos/treino-codigo/historico.md` (crie a pasta e o arquivo se não existirem) para não repetir commit e ver as lacunas anteriores.
 2. Procure um commit recente escrito com agente:
    `git -C ~/Documents/IA/projetos/pad-cut-ai log --since=30.days --format='%h %s' --grep='Co-Authored-By' -i`
    (alterne com `~/Documents/IA/ferramentas/video/editor-amarelo` e `~/Documents/IA/scripts`).
@@ -33,7 +33,7 @@ Objetivo: o Paulo vira dev júnior → pleno. Na entrevista ninguém deixa usar 
 Nota de cada pergunta: 0 (não sabia), 1 (parcial ou com dica), 2 (sozinho e certo). Explique a resposta certa **depois** da tentativa, curta.
 
 ## Passo 3 — registrar
-Acrescente em `~/Documents/IA/treino-codigo/historico.md` uma linha:
+Acrescente em `~/Documents/IA/projetos/treino-codigo/historico.md` uma linha:
 `| AAAA-MM-DD | projeto | commit | assunto | notas (O/P/M) | lacuna principal | próximo passo |`
 A cada 5 sessões, some as lacunas que se repetem (ex.: "não sei o que é um generator", "não leio testes") e sugira **um** estudo curto para a semana, ligado ao roadmap de carreira (`~/Documents/IA/planos/2026-12-05-roadmap-carreira.md`, se existir).
 
