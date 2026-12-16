@@ -1,6 +1,10 @@
 ---
 name: corte-video-respect
 description: "Use when cutting videos with the corte_video_respect rule: do not select clips that talk about people, point to people, imply people, resemble people, mention names, describe identifiable persons, compare someone to a person, or create a cut whose hook depends on a person reference. Trigger on \"corte_video_respect\", \"corte video respect\", \"corte respeitoso\", \"nao pegue cortes sobre pessoas\", \"sem falar de pessoas\", \"sem remeter a pessoas\", or \"sem lembrar pessoas\"."
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Corte Video Respect
