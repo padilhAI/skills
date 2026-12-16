@@ -1,6 +1,10 @@
 ---
 name: capcut-operador
 description: Opera o CapCut desktop deste Mac (9.7, PT) sem o usuário tocar no app — gera projetos com motion nativo (transições, efeitos, animações de texto, keyframes, máscaras, legendas, ducking), abre e exporta por OCR + cliques, valida o MP4. Use sempre que o usuário pedir vídeo "no CapCut", "feito no CapCut", motion/legenda/efeito do CapCut, exportar projeto do CapCut, ou mexer em projetos do CapCut.
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Operador de CapCut (Mac, CapCut 9.7.0 internacional, conta free — Pro expirado)

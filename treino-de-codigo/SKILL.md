@@ -1,6 +1,10 @@
 ---
 name: treino-de-codigo
 description: Treino diário (30–45 min) para o Paulo ler, explicar e alterar à mão o código que os agentes escreveram nos projetos dele (Pad Cut AI, Editor Amarelo, ia-scripts). Use quando ele digitar /treino-de-codigo, pedir "treino do dia", "exercício de código" ou "quero treinar leitura de código". Não use para corrigir bug de verdade nem para escrever código por ele.
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Treino de código

@@ -1,6 +1,10 @@
 ---
 name: ae-camera-paralaxe
-description: Câmera 3D com paralaxe DENTRO do After Effects, montada por script a partir de um JSON — fotos virando 2.5D (profundidade + preenchimento do fundo), arte estática em camadas, tipografia 3D letra a letra, viagem da câmera atravessando janela/névoa de uma cena para outra, poeira, raios de luz, DOF, grão e vinheta; e rastreamento de câmera (3D Camera Tracker) para pôr texto/objeto 3D num vídeo filmado. Use quando o usuário pedir "paralaxe no After Effects", "câmera 3D no AE", "foto 2.5D", "documentário com fotos antigas em 3D", "efeito de fotos históricas se mexendo", "atravessar a janela para a próxima cena", "texto 3D no vídeo filmado / camera tracker", ou mandar referência de vídeo nesse estilo (ex.: pins do Pinterest de edição histórica/colagem editorial com câmera 3D).
+description: 'Câmera 3D com paralaxe DENTRO do After Effects, montada por script a partir de um JSON — fotos virando 2.5D (profundidade + preenchimento do fundo), arte estática em camadas, tipografia 3D letra a letra, viagem da câmera atravessando janela/névoa de uma cena para outra, poeira, raios de luz, DOF, grão e vinheta; e rastreamento de câmera (3D Camera Tracker) para pôr texto/objeto 3D num vídeo filmado. Use quando o usuário pedir "paralaxe no After Effects", "câmera 3D no AE", "foto 2.5D", "documentário com fotos antigas em 3D", "efeito de fotos históricas se mexendo", "atravessar a janela para a próxima cena", "texto 3D no vídeo filmado / camera tracker", ou mandar referência de vídeo nesse estilo (ex.: pins do Pinterest de edição histórica/colagem editorial com câmera 3D).'
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Câmera 3D e paralaxe no After Effects

@@ -1,6 +1,10 @@
 ---
 name: cortes-padilha
 description: Use when editing talking-head videos, interviews, ads, Reels, Shorts, TikToks, YouTube videos, or any spoken video where the user wants a more direct delivery by removing pauses, repeated words, stutters, filler words, false starts, dead air, breathing gaps, and verbal hesitations. Also use when the user mentions "corta as pausas", "remove gaguejos", "tira palavras repetidas", "deixa mais direto", "corte seco", "limpar a fala", "ritmo mais rapido", "sem enrolacao", "edicao dinamica", or "Cortes-Padilha".
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Cortes-Padilha

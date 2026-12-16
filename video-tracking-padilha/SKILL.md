@@ -1,6 +1,10 @@
 ---
 name: video-tracking-padilha
 description: Use when editing vertical social videos, Instagram Reels, TikTok, Shorts, or any 9:16 talking-head cut where the speaker must stay centered. Enforces smooth, subtle speaker reframing without black bars, empty edges, jitter, flicker, or aggressive motion.
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Video-Tracking-Padilha

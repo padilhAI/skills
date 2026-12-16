@@ -1,6 +1,10 @@
 ---
 name: corte-opus-xml-padilha
 description: "Use when the user asks to make video cuts, Opus Clip style clips, Cortes-Padilha edits, social video cuts, Premiere XML, DaVinci XML, FCPXML, EDL, or says \"faz um corte\", \"corta esse video\", \"gera cortes\", \"estilo Opus Clip\", \"abre no Premiere\", or \"abre no DaVinci\". Enforces the user's saved workflow: use OPENAI_API_KEY from the environment, no burned subtitles by default, deliver clean videos plus timeline interchange files."
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Corte Opus XML Padilha
