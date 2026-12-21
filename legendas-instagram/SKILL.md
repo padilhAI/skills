@@ -1,6 +1,10 @@
 ---
 name: legendas-instagram
 description: Escreve legendas de Instagram (posts, Reels, cortes de vídeo) humanizadas e autênticas — nunca um resumo/paráfrase da fala do vídeo, sempre com algo a mais que o vídeo não diz, calibradas pela voz real de quem vai postar. Use esta skill sempre que o usuário pedir "legenda", "legenda para Instagram", "caption", "o que eu posto junto desse vídeo/corte" ou similar, mesmo que não mencione o nome da skill — vale para qualquer pessoa/marca/projeto, não só um cliente específico.
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Legendas de Instagram

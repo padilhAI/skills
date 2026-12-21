@@ -1,6 +1,10 @@
 ---
 name: desenhar-agente
 description: Desenha um agente, skill, bot, rotina ou automação antes de criá-lo, entrevistando o usuário uma pergunta por vez (objetivo, processo, repetição, conhecimento tácito, retorno, gatilho, escopo) e entregando uma ficha aprovada. Use quando o usuário quiser criar ou refazer um agente, um membro de equipe de agentes, uma skill, um bot, uma rotina agendada ou uma automação ("cria um agente que…", "quero automatizar…", "monta um bot pra…", "faz uma rotina que…"), antes de escrever qualquer arquivo dele. Não use para ajustar uma regra pequena de algo que já existe.
+license: MIT. Copyright (c) 2026 Paulo Padilha. Texto da licença em https://github.com/padilhAI/skills/blob/main/LICENSE
+metadata:
+  author: Paulo Padilha (padilhAI)
+  source: https://github.com/padilhAI/skills
 ---
 
 # Desenhar agente
