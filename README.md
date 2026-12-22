@@ -1,6 +1,8 @@
-# skills
+<h1><img src="docs/banner.png" alt="skills: the Claude Code skills I use for video editing, captions and studying."></h1>
 
 Claude Code skills I use for video editing, captions and studying. Most of them are mine; three come from other authors and keep their license.
+
+![Map of the 12 skills: six for video, three for writing and studying, three from other authors.](docs/skills-map.png)
 
 ## Mine
 
